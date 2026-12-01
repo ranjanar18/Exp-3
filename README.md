@@ -52,6 +52,7 @@ The actors in this are Employee , Admin , Passenger , Locomotive .
 ## SEQUENCE DIAGRAM
 
 
+<img width="1246" height="1081" alt="image" src="https://github.com/user-attachments/assets/aa99f640-355b-4971-827a-dd64febb1991" />
 
 
 # RESULT:
